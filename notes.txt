@@ -1,0 +1,5 @@
+Rust is a systems programming language.
+Python is easy to learn.
+Rust has ownership and borrowing.
+Go is another programming language.
+I am learning Rust.
